@@ -63,9 +63,8 @@
 ---
 
 ## 📫 Connect with me | Liên hệ
-- 📧 **Email:** [Your Email Address]
-- 💼 **LinkedIn:** [Your LinkedIn Profile]
-- 🎓 **Student ID:** 22200038 (HCMUS)
+- 📧 **Email:** vodunghlhk@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/henry2k4/
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20views&color=0e75b6&style=flat" alt="Henry's profile views" />
