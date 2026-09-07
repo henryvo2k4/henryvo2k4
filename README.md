@@ -36,20 +36,21 @@
 
 ## 🌟 Featured Projects | Dự án tiêu biểu
 
-### 🛣️ [Henry Road Monitor](https://github.com/[YOUR_USERNAME]/henry-road-monitor)
+### 🛣️ [RODA - Road Monitoring System](https://github.com/henryvo2k4/RODA)
 - **EN:** IoT-GIS system for real-time road condition monitoring and traffic incident alerts.
 - **VN:** Hệ thống IoT-GIS giám sát tình trạng mặt đường và cảnh báo sự cố giao thông theo thời gian thực.
-- **Tech:** ESP32, Sensors, Vercel, Leaflet.js.
+- **Tech:** C/C++, ESP32, MPU6050, JSN-SR04T, GPS (NEO-6M), MicroSD, I²C, UART, SPI, Wi-Fi, REST API, JSON, Supabase, PostgreSQL, Python, YOLOv8, Hugging Face, Leaflet, OpenStreetMap, Android, Vercel.
 
-### 🦾 [RF Robotic Arm Control System](https://github.com/[YOUR_USERNAME]/rf-robotic-arm)
+### 🦾 [RF Robotic Arm Control System](https://github.com/henryvo2k4/RF-Motor-Control-System)
 - **EN:** Precise wireless control system for robotic arms using RF communication.
 - **VN:** Hệ thống điều khiển chính xác cánh tay Robot thông qua giao tiếp sóng vô tuyến (RF).
-- **Tech:** C++, Wireless Modules, Motor Control.
+- **Tech:** C/C++, Arduino IDE, Arduino Mega, nRF24L01, SPI, A4988, Stepper Motor, Servo Motor, EEPROM
 
-### 🗺️ [Thu Duc Land Cover Mapping](https://github.com/[YOUR_USERNAME]/thu-duc-landcover)
-- **EN:** Analyzing land cover changes in Thu Duc city (2020-2025) using Sentinel-2 data.
-- **VN:** Lập bản đồ và phân tích biến động lớp phủ khu vực Thủ Đức (2020-2025) từ dữ liệu vệ tinh Sentinel-2.
-- **Tech:** ENVI, GIS, Remote Sensing.
+### 🗺️ [Breezi Air Purifier](https://github.com/henryvo2k4/Breezi-Air-Purifier)
+- **EN:** A comprehensive Smart Air Purifier and Environmental Monitoring system.
+- **VN:** Hệ thống Máy lọc không khí và Quan trắc môi trường thông minh..
+- **Tech:** C/C++, Arduino IDE, ESP32, LVGL, ILI9341 TFT, PMS, SHT31, MQ135, MQ131, VOC Sensor, I²C, UART, SPI, Wi-Fi, HTTP,
+   JSON, WebServer, EEPROM
 
 ---
 
